@@ -79,7 +79,7 @@ class Worksheet:
         Return first row of data as dictionary
         :return: first row of data as dictionary
         """
-        return self.sheet_items[0]
+        pass
 
     @property
     def sanitize_sheet_items(self):
@@ -88,10 +88,4 @@ class Worksheet:
         :param self: XLSX or CSV Object
         :return: Array of rows as dictionaries
         """
-        sanitized_items = self.sheet_items
-        for item in sanitized_items:
-            if None in item:
-                del item[None]
-            elif "" in item:
-                del item[""]
-        return sanitized_items
+        pass
